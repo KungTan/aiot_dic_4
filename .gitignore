@@ -1,0 +1,16 @@
+# Python environments
+.venv
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local database (Do not upload to Git)
+aiotdb.db
+*.db
+*.sqlite3
+
+# Windows thumbnail caches
+Thumbs.db
